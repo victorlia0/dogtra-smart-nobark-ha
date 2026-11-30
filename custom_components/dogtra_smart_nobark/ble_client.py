@@ -97,9 +97,11 @@ class DogtraBleClient:
                 f"{UUID_DOGTRA_STATUS_CHAR} on {self.state.address}, got {len(raw)} bytes"
             )
 
-        self.decoder.decode_characteristic_payload(
+        bark_delta = self.decoder.decode_characteristic_payload(
             UUID_DOGTRA_STATUS_CHAR, raw, self.state
         )
+        if bark_delta > 0 and self._on_state_updated:
+            self._on_state_updated(bark_delta)
         return bytes(raw[:DOGTRA_STATUS_PACKET_LEN])
 
     async def async_set_mode(

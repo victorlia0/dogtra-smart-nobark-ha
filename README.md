@@ -4,7 +4,7 @@
 
 # Dogtra Smart NoBark — Home Assistant Integration
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/integration)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Local Bluetooth Low Energy (BLE) custom integration for the **Dogtra Smart NoBark** collar in **Home Assistant**. Works seamlessly with both local Home Assistant Bluetooth adapters and **ESPHome Bluetooth Proxies** — no cloud account or phone app required once configured.
@@ -56,10 +56,11 @@ Local Bluetooth Low Energy (BLE) custom integration for the **Dogtra Smart NoBar
 ## Installation
 
 ### Option 1: HACS (Recommended)
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=victorlia0&repository=dogtra-smart-nobark-ha&category=integration)
+
 1. Open **HACS** in Home Assistant.
-2. Click the **⋮** menu (top right) → **Custom repositories**.
-3. Add this repository URL with category **Integration**.
-4. Search for **Dogtra Smart NoBark**, click **Download**, and **Restart Home Assistant**.
+2. Search for **Dogtra Smart NoBark**.
+3. Click **Download**, then **Restart Home Assistant**.
 
 ### Option 2: Manual Installation
 1. Copy the `custom_components/dogtra_smart_nobark` folder into your Home Assistant `<config>/custom_components/` directory.
